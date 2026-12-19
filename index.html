@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>KROK — магазин кросівок</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <a class="logo" href="#top">KROK</a>
+    <nav>
+        <a href="#catalog">Каталог</a>
+        <a href="#about">Про магазин</a>
+    </nav>
+    <a class="bag" href="#cart">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M5 8h14l2 13H3L5 8zM9 10V6a3 3 0 0 1 6 0v4"/>
+        </svg>
+        Кошик <span id="amount">0</span>
+    </a>
+</header>
+
+<main>
+    <section class="banner">
+        <h1>Твій темп.<br>Твій крок.</h1>
+        <a href="#catalog">До каталогу <span>↘</span></a>
+        <img src="jordan.webp" alt="Червоно-білі кросівки Nike Air Jordan 1">
+    </section>
+
+    <div class="store">
+        <section id="catalog">
+            <h2>Кросівки</h2>
+            <div class="products">
+                <article class="card">
+                    <div class="photo"><img src="rider.webp" alt="Puma Future Rider"></div>
+                    <h3>Puma Future Rider</h3>
+                    <p><b class="price">3290</b> грн</p>
+                    <label>Розмір <select aria-label="Розмір Puma Future Rider">
+                        <option>38</option><option>39</option><option>40</option>
+                        <option>41</option><option>42</option><option>43</option>
+                    </select></label>
+                    <div class="row">
+                        <div class="counter">
+                            <button data-minus aria-label="Зменшити">−</button>
+                            <span>1</span>
+                            <button data-plus aria-label="Збільшити">+</button>
+                        </div>
+                        <button data-cart>У кошик</button>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <div class="photo"><img src="jordan.webp" alt="Nike Air Jordan 1"></div>
+                    <h3>Nike Air Jordan 1</h3>
+                    <p><b class="price">5190</b> грн</p>
+                    <label>Розмір <select aria-label="Розмір Nike Air Jordan 1">
+                        <option>38</option><option>39</option><option>40</option>
+                        <option>41</option><option>42</option><option>43</option>
+                    </select></label>
+                    <div class="row">
+                        <div class="counter">
+                            <button data-minus aria-label="Зменшити">−</button>
+                            <span>1</span>
+                            <button data-plus aria-label="Збільшити">+</button>
+                        </div>
+                        <button data-cart>У кошик</button>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <div class="photo"><img src="arrow.webp" alt="Off-White Arrow"></div>
+                    <h3>Off-White Arrow</h3>
+                    <p><b class="price">4790</b> грн</p>
+                    <label>Розмір <select aria-label="Розмір Off-White Arrow">
+                        <option>38</option><option>39</option><option>40</option>
+                        <option>41</option><option>42</option><option>43</option>
+                    </select></label>
+                    <div class="row">
+                        <div class="counter">
+                            <button data-minus aria-label="Зменшити">−</button>
+                            <span>1</span>
+                            <button data-plus aria-label="Збільшити">+</button>
+                        </div>
+                        <button data-cart>У кошик</button>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <div class="photo"><img src="nike.webp" alt="Nike Baseball"></div>
+                    <h3>Nike Baseball</h3>
+                    <p><b class="price">2870</b> грн</p>
+                    <label>Розмір <select aria-label="Розмір Nike Baseball">
+                        <option>38</option><option>39</option><option>40</option>
+                        <option>41</option><option>42</option><option>43</option>
+                    </select></label>
+                    <div class="row">
+                        <div class="counter">
+                            <button data-minus aria-label="Зменшити">−</button>
+                            <span>1</span>
+                            <button data-plus aria-label="Збільшити">+</button>
+                        </div>
+                        <button data-cart>У кошик</button>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <aside id="cart">
+            <h2>Кошик</h2>
+            <div id="empty">
+                <svg width="54" height="54" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M9 16h30l3 27H6l3-27zM18 20V11a6 6 0 0 1 12 0v9"/>
+                </svg>
+                <p>Кошик порожній</p>
+                <a href="#catalog">Обрати кросівки</a>
+            </div>
+            <div class="cart-wrapper"></div>
+            <div id="order" hidden>
+                <p class="row">Разом <b id="total"></b></p>
+                <button id="checkout">Оформити замовлення</button>
+            </div>
+            <p id="message" role="status"></p>
+        </aside>
+    </div>
+</main>
+
+<footer id="about">
+    <h2>Про магазин</h2>
+    <p>KROK — навчальний магазин кросівок. Замовлення тестові, без оплати й доставки.</p>
+    <small>Фото товарів — <a href="https://dummyjson.com/products/category/mens-shoes">DummyJSON</a></small>
+</footer>
+<script src="counter.js"></script>
+<script src="cart.js"></script>
+</body>
+</html>
+
