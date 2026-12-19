@@ -1,10 +1,12 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,700;1,900&display=swap');
+
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
 body {
     margin: auto;
     max-width: 1240px;
     padding: 0 32px;
-    font-family: Arial, sans-serif;
+    font-family: "Montserrat", Arial, sans-serif;
     color: #181916;
 }
 a { color: inherit; }
@@ -27,7 +29,7 @@ header { padding: 22px 0; }
 header a, .banner a { text-decoration: none; }
 .logo {
     font-size: 34px;
-    font-weight: 1000;
+    font-weight: 900;
     font-style: italic;
     letter-spacing: -2px;
 }
